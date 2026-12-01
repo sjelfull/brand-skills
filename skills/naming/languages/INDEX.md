@@ -11,6 +11,7 @@ Use these **instead of** (not alongside) the English-centric `phonosemantics.md`
 | [pl.md](pl.md) | Polish | Consonant clusters, sibilant system, Slavic mythology, diminutives, case studies (Allegro, BLIK, Żabka) |
 | [pt-PT.md](pt-PT.md) | European Portuguese | Vowel reduction, maritime cultural territory, diacritics strategy, understated elegance |
 | [pt-BR.md](pt-BR.md) | Brazilian Portuguese | Open vowels, diminutive system, Tupi-Guarani vocabulary, regional variation, musical rhythm |
+| [nb.md](nb.md) | Norwegian (bokmål) | First-syllable stress, compounds written as one word, definite suffix, what sounds translated, æøå and domains, Norid/Brreg/Patentstyret checks |
 
 ## Adding a new language
 
